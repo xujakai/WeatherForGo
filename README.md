@@ -1,3 +1,5 @@
+
+
 # WeatherForGo
 基于go的天气系统，包含天气预报、天气预警、降温提醒、带伞提醒
 
@@ -61,7 +63,7 @@ push:
 noti:
   - pro: 10118 #省
     district: 06 #市
-    city: 08 #区
+    city: 08 #县区
     info: 固始县 #展示标识
     alarm: true #是否预警
     remind: true #前一天有雨提醒
